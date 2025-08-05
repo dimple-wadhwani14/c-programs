@@ -1,0 +1,26 @@
+//program to read two array of size 5 and store their sum into a third array
+#include <stdio.h>
+
+int main(){
+    int a[5], b[5], c[5],i;
+    printf("enter the elements of first array:");
+    for(i=0; i<5; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+    printf("enter the elements of second array:");
+    for(i=0; i<5; i++)
+    {
+        scanf("%d", &b[i]);
+    }
+    for(i=0; i<5; i++)
+    {
+        c[i] = a[i] + b[i];
+    }
+    printf("the sum of the two arrays is:");
+    for(i=0; i<5; i++)
+    {
+        printf("%d ",c[i]);
+    }
+    return 0;
+}
